@@ -1,5 +1,3 @@
-<img align="right" width="150" src="assets/avatar.jpg" alt="Peiyu Wang" />
-
 # Peiyu Wang
 
 Research Engineer & Tech Lead · [Skywork AI](https://skywork.ai/)<br/>
@@ -10,9 +8,13 @@ Founder of Skywork's Multimodal Understanding and Build Agent teams
 <a href="https://huggingface.co/OrlandoHugBot" title="Hugging Face"><img src="https://cdn.simpleicons.org/huggingface/FFD21E" height="18" alt="Hugging Face" /></a>&nbsp;&nbsp;
 <a href="https://github.com/Orlando-CS" title="GitHub"><img src="https://cdn.simpleicons.org/github/6e7681" height="18" alt="GitHub" /></a>
 
-### Teaching large models to see, then to act.
+<p>
+  <img src="assets/avatar.jpg" width="176" alt="Peiyu Wang" />&nbsp;
+  <a href="https://www.youtube.com/watch?v=l10MApNJvWo"><img src="https://github.com/user-attachments/assets/5558b421-f617-4053-b581-97c1fb3b95e7" width="478" alt="Skywork Super Agents launch demo" /></a><br/>
+  <sub>Speaking at ML Summit 2025 · <a href="https://www.youtube.com/watch?v=l10MApNJvWo">Skywork Super Agents launch demo ▶</a></sub>
+</p>
 
-<br clear="right"/>
+### Teaching large models to see, then to act.
 
 I'm **Peiyu Wang**. My work follows one thread: **give large models eyes, then give them hands.** A model that can see understands the world it is asked about. A model that can act does something about it.
 
@@ -45,11 +47,6 @@ A model that only answers questions leaves the work to the user. I founded the B
 
 **May 2025** · [Skywork Super Agents](https://www.youtube.com/watch?v=l10MApNJvWo): end-to-end agents for office and research work<br/>
 **May 2026** · [SkyClaw-v1.0](https://github.com/SkyworkAI/skyclaw/tree/main): agent model with million-token context for tool use, multi-turn execution, and code
-
-<p>
-  <a href="https://www.youtube.com/watch?v=l10MApNJvWo"><img src="https://github.com/user-attachments/assets/5558b421-f617-4053-b581-97c1fb3b95e7" width="520" alt="Skywork Super Agents launch demo" /></a><br/>
-  <sub>▶ Skywork Super Agents: launch demo</sub>
-</p>
 
 ### 🟢 Also at Skywork
 
